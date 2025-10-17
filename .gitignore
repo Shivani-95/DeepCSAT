@@ -1,0 +1,31 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model files (optional if large)
+models/*.keras
+models/*.h5
+models/*.pkl
+
+# Data files (optional, if sensitive)
+data/*.csv
+
+# Logs
+*.log
